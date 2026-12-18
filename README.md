@@ -18,6 +18,7 @@ I enjoy building hands-on **electronics, IoT, and embedded systems** prototypes�
 
 ### 🚀 Featured Projects
 
+- **[Footstep Energy Harvesting](https://github.com/eniiyan6/Footsteps-Energy-Harvest)** — Piezoelectric disc and supercapacitor energy harvester monitored by an Arduino Uno with live OLED voltage, step, and energy tracking.
 - **[Automatic Street Light (Without Microcontroller)](https://github.com/eniiyan6)** — Energy-saving street light prototype using pure hardware logic (PIR + LDR in Tinkercad, and a 3-lamp IR sensor physical road model).
 - **[AI-Based Smart Crop Monitoring & Farming Assistant](https://github.com/eniiyan6)** *(HACKZEN ’26)* — Smart agriculture prototype combining soil NPK/environmental sensing, AI leaf disease detection, and automated dosing control. *(Hardware in progress; research paper submitted to an international conference.)*
 - **ESP32-S3 Smart Irrigation System** — Wokwi + PlatformIO simulation with soil moisture, DHT, NPK sensors, I2C LCD, and relay pump control.
